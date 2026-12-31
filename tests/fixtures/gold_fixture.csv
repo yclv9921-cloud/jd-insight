@@ -1,0 +1,5 @@
+id,job_title,city,job_family,ai_related,linux,windows,tcpip,routing,firewall,waf,idsips,siem,vuln,pentest,incident,compliance,cloud,python,database,container,crypto,datasec,llmsec,netauto,notes,text
+fixture_001,网络安全工程师（安全运营方向）,上海,安全运营,0,1,0,1,0,1,1,1,1,0,0,1,1,0,1,0,0,0,0,0,0,,
+fixture_002,渗透测试工程师,北京,渗透测试,0,1,0,0,0,0,0,0,0,1,1,0,0,0,1,1,0,0,0,0,0,,
+fixture_003,网络工程师,深圳,网络工程师,0,0,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,,
+fixture_004,大模型安全工程师,杭州,网络安全工程师,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,1,1,0,,

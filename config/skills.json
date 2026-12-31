@@ -1,0 +1,458 @@
+{
+  "job_families": [
+    "网络工程师",
+    "网络安全工程师",
+    "安全运营",
+    "渗透测试",
+    "云安全",
+    "AI安全",
+    "其他"
+  ],
+  "skills": [
+    {
+      "key": "linux",
+      "name": "Linux",
+      "aliases": [
+        "linux",
+        "unix",
+        "centos",
+        "ubuntu",
+        "red hat",
+        "redhat",
+        "rhel",
+        "debian",
+        "kylin",
+        "麒麟",
+        "统信",
+        "rocky linux"
+      ]
+    },
+    {
+      "key": "windows",
+      "name": "Windows",
+      "aliases": [
+        "windows",
+        "windows server",
+        "win server",
+        "域控",
+        "active directory",
+        "ad域"
+      ]
+    },
+    {
+      "key": "tcpip",
+      "name": "TCP/IP",
+      "aliases": [
+        "tcp/ip",
+        "tcpip",
+        "tcp ip",
+        "网络协议",
+        "osi",
+        "ipv4",
+        "ipv6",
+        "dns",
+        "dhcp",
+        "arp",
+        "icmp"
+      ]
+    },
+    {
+      "key": "routing",
+      "name": "路由交换",
+      "aliases": [
+        "路由交换",
+        "路由",
+        "交换",
+        "vlan",
+        "ospf",
+        "bgp",
+        "stp",
+        "vxlan",
+        "mpls",
+        "交换机",
+        "路由器",
+        "数通",
+        "静态路由",
+        "策略路由",
+        "sd-wan"
+      ]
+    },
+    {
+      "key": "firewall",
+      "name": "防火墙",
+      "aliases": [
+        "防火墙",
+        "firewall",
+        "iptables",
+        "nftables",
+        "安全网关",
+        "边界防护",
+        "acl",
+        "网闸",
+        "堡垒机"
+      ]
+    },
+    {
+      "key": "waf",
+      "name": "WAF",
+      "aliases": [
+        "waf",
+        "web应用防火墙",
+        "web application firewall",
+        "应用防火墙"
+      ]
+    },
+    {
+      "key": "idsips",
+      "name": "IDS/IPS",
+      "aliases": [
+        "ids",
+        "ips",
+        "hids",
+        "入侵检测",
+        "入侵防御",
+        "snort",
+        "suricata",
+        "zeek"
+      ]
+    },
+    {
+      "key": "siem",
+      "name": "SIEM/日志分析",
+      "aliases": [
+        "siem",
+        "soc",
+        "日志",
+        "日志分析",
+        "日志审计",
+        "elk",
+        "splunk",
+        "wazuh",
+        "态势感知",
+        "安全监测",
+        "告警",
+        "事件分析",
+        "安全运营中心"
+      ]
+    },
+    {
+      "key": "vuln",
+      "name": "漏洞扫描/评估",
+      "aliases": [
+        "漏洞",
+        "漏洞扫描",
+        "漏洞评估",
+        "漏洞管理",
+        "漏扫",
+        "nessus",
+        "openvas",
+        "awvs",
+        "基线检查",
+        "风险评估"
+      ]
+    },
+    {
+      "key": "pentest",
+      "name": "渗透测试",
+      "aliases": [
+        "渗透",
+        "渗透测试",
+        "红队",
+        "攻防演练",
+        "攻防",
+        "web安全",
+        "代码审计",
+        "漏洞利用",
+        "提权",
+        "内网渗透",
+        "ctf",
+        "红蓝对抗",
+        "逆向"
+      ]
+    },
+    {
+      "key": "incident",
+      "name": "应急响应",
+      "aliases": [
+        "应急响应",
+        "应急",
+        "事件响应",
+        "入侵排查",
+        "溯源",
+        "取证",
+        "安全事件",
+        "应急处置",
+        "护网",
+        "重保",
+        "应急演练"
+      ]
+    },
+    {
+      "key": "compliance",
+      "name": "等保/合规",
+      "aliases": [
+        "等保",
+        "等级保护",
+        "等保测评",
+        "合规",
+        "网络安全法",
+        "数据安全法",
+        "个人信息保护法",
+        "iso27001",
+        "27001",
+        "gdpr",
+        "监管",
+        "审计"
+      ]
+    },
+    {
+      "key": "cloud",
+      "name": "云安全",
+      "aliases": [
+        "云安全",
+        "云平台",
+        "云计算",
+        "阿里云",
+        "华为云",
+        "腾讯云",
+        "aws",
+        "azure",
+        "私有云",
+        "公有云",
+        "混合云",
+        "虚拟化",
+        "vmware",
+        "openstack",
+        "云原生"
+      ]
+    },
+    {
+      "key": "python",
+      "name": "Python/Shell",
+      "aliases": [
+        "python",
+        "shell",
+        "bash",
+        "powershell",
+        "脚本",
+        "自动化脚本"
+      ]
+    },
+    {
+      "key": "database",
+      "name": "数据库",
+      "aliases": [
+        "数据库",
+        "mysql",
+        "oracle",
+        "sql server",
+        "postgresql",
+        "redis",
+        "mongodb",
+        "sql",
+        "达梦",
+        "人大金仓"
+      ]
+    },
+    {
+      "key": "container",
+      "name": "容器/K8s",
+      "aliases": [
+        "容器",
+        "docker",
+        "kubernetes",
+        "k8s",
+        "容器安全",
+        "镜像安全"
+      ]
+    },
+    {
+      "key": "crypto",
+      "name": "密码学/PKI",
+      "aliases": [
+        "密码学",
+        "加密",
+        "解密",
+        "pki",
+        "ca",
+        "tls",
+        "ssl",
+        "国密",
+        "数字签名",
+        "密钥管理",
+        "证书管理"
+      ]
+    },
+    {
+      "key": "datasec",
+      "name": "数据安全",
+      "aliases": [
+        "数据安全",
+        "数据脱敏",
+        "数据分类分级",
+        "dlp",
+        "数据防泄漏",
+        "隐私保护",
+        "个人信息保护",
+        "数据治理"
+      ]
+    },
+    {
+      "key": "llmsec",
+      "name": "AI/LLM安全",
+      "aliases": [
+        "ai安全",
+        "人工智能安全",
+        "大模型安全",
+        "llm安全",
+        "模型安全",
+        "prompt注入",
+        "提示词注入",
+        "rag安全",
+        "模型供应链",
+        "生成式ai安全",
+        "对抗攻击",
+        "ai红队",
+        "大模型护栏",
+        "内容安全"
+      ]
+    },
+    {
+      "key": "netauto",
+      "name": "网络自动化",
+      "aliases": [
+        "网络自动化",
+        "ansible",
+        "terraform",
+        "netconf",
+        "yang",
+        "sdn",
+        "自动化运维",
+        "devops",
+        "ci/cd",
+        "cicd",
+        "jenkins",
+        "git",
+        "自动化部署",
+        "python网络自动化"
+      ]
+    }
+  ],
+  "job_family_rules": [
+    {
+      "family": "AI安全",
+      "keywords": [
+        "AI安全",
+        "大模型安全",
+        "模型安全",
+        "内容安全",
+        "AI代码安全",
+        "代码安全",
+        "Agent安全",
+        "安全大模型",
+        "网络安全大模型",
+        "AI红队",
+        "智能安全",
+        "大模型风控",
+        "AI风控"
+      ]
+    },
+    {
+      "family": "云安全",
+      "keywords": [
+        "云安全",
+        "云平台安全",
+        "容器安全",
+        "云原生安全",
+        "k8s安全"
+      ]
+    },
+    {
+      "family": "渗透测试",
+      "keywords": [
+        "渗透测试",
+        "渗透",
+        "红队",
+        "攻防演练",
+        "漏洞挖掘",
+        "逆向",
+        "ctf",
+        "红蓝对抗"
+      ]
+    },
+    {
+      "family": "安全运营",
+      "keywords": [
+        "安全运营",
+        "soc",
+        "安全监测",
+        "应急响应",
+        "事件响应",
+        "研判",
+        "威胁分析",
+        "告警分析",
+        "护网",
+        "蓝队",
+        "安全值守"
+      ]
+    },
+    {
+      "family": "网络安全工程师",
+      "keywords": [
+        "网络安全",
+        "信息安全",
+        "安全工程师",
+        "安全运维",
+        "安全服务",
+        "安全建设",
+        "等保",
+        "安全合规",
+        "安全架构",
+        "安全开发"
+      ]
+    },
+    {
+      "family": "网络工程师",
+      "keywords": [
+        "网络工程师",
+        "网络运维",
+        "网络管理",
+        "网络规划",
+        "网络实施",
+        "网络架构",
+        "路由交换",
+        "数通",
+        "网络部署",
+        "网络技术支持"
+      ]
+    }
+  ],
+  "ai_related_aliases": [
+    "ai安全",
+    "人工智能安全",
+    "大模型",
+    "llm",
+    "aigc",
+    "生成式",
+    "prompt",
+    "提示词",
+    "rag",
+    "模型安全",
+    "智能体",
+    "agent",
+    "机器学习",
+    "深度学习",
+    "人工智能",
+    "ai红队",
+    "模型供应链",
+    "qwen",
+    "llama",
+    "deepseek",
+    "gpt",
+    "chatgpt",
+    "claude",
+    "langchain",
+    "dify",
+    "coze"
+  ]
+}

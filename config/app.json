@@ -1,0 +1,16 @@
+{
+  "raw_dir": "data/raw",
+  "processed_file": "data/processed/jd_clean.jsonl",
+  "pred_dir": "data/predictions",
+  "annotation_template": "data/annotations/annotation_template.csv",
+  "gold_file": "data/annotations/gold.csv",
+  "llm_pred_file": "data/predictions/qwen.jsonl",
+  "regex_pred_file": "data/predictions/regex.jsonl",
+  "metrics_dir": "reports/metrics",
+  "figures_dir": "reports/figures",
+  "prompt_file": "prompts/extract_v1.txt",
+  "cache_dir": "data/cache/llm",
+  "sample_size": 60,
+  "seed": 42,
+  "n_clusters": 4
+}

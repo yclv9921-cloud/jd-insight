@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
+*.log
+
+# Raw data may contain platform/recruiter information. Keep it local until you
+# have checked the source ToS and completed manually reviewed anonymization.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/README.md
+
+# LLM cache is reproducible and can be large.
+data/cache/*
+!data/cache/.gitkeep
+!data/cache/README.md
+
+# Local smoke-test outputs.
+tests/tmp/
+
+# Downloaded Ollama installer (large binary) and installer temp dir.
+OllamaSetup*.exe
+.ollama_tmp/

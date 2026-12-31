@@ -1,0 +1,5 @@
+﻿cluster,top_skills,members,member_names
+1,Python/Shell、密码学/PKI、漏洞扫描/评估,python;crypto;vuln;llmsec;routing;tcpip;pentest;compliance;siem;firewall;linux;container;database;idsips;datasec;cloud;waf,Python/Shell、密码学/PKI、漏洞扫描/评估、AI/LLM安全、路由交换、TCP/IP、渗透测试、等保/合规、SIEM/日志分析、防火墙、Linux、容器/K8s、数据库、IDS/IPS、数据安全、云安全、WAF
+2,应急响应,incident,应急响应
+3,Windows,windows,Windows
+4,网络自动化,netauto,网络自动化

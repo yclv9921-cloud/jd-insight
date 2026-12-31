@@ -1,0 +1,31 @@
+{
+  "source_dataset": "Bingapplier/china-ai-jobs",
+  "source_url": "https://hf-mirror.com/datasets/Bingapplier/china-ai-jobs/resolve/main/jobs-2026-09-26.parquet",
+  "source_page": "https://huggingface.co/datasets/Bingapplier/china-ai-jobs",
+  "license": "CC-BY-4.0",
+  "snapshot": "2026-09-26",
+  "selection_date": "2026-12-17T01:44:58.518821+00:00",
+  "selection": "active, 社招/校招, full-time only, jd_text >= 100 chars; title contains a network/security role phrase with a job-level word; exclude physical safety, logistics network, product/project/presales roles, content-review operations, internships, and finance-only risk roles; deduplicate by jd_hash; stratified sample: network + AI security + other security",
+  "stats": {
+    "active_fulltime_jds_after_min_length": 13207,
+    "security_title_matches": 295,
+    "network_title_matches": 46,
+    "ai_security_title_matches": 447,
+    "candidate_union": 315,
+    "candidate_unique_jd_hashes": 315,
+    "pool_sizes": {
+      "network": 36,
+      "ai_security": 144,
+      "other_security": 135
+    },
+    "selected": 300,
+    "selected_strata": {
+      "network": 36,
+      "ai_security": 132,
+      "other_security": 132
+    },
+    "seed": 42
+  },
+  "output": "data\\raw\\china_ai_jobs_security_300.jsonl",
+  "output_count": 300
+}
